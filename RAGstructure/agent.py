@@ -1,43 +1,4 @@
 
-# from . import tools as tl
-# from .prompts import system_agent_prompt
-# from langchain_groq import ChatGroq
-# from .tools import collecting_info
-# from langchain.agents import create_agent
-# from langchain.messages import HumanMessage
-
-# llm = ChatGroq(
-#     model="openai/gpt-oss-20b",
-#     temperature=0
-# )
-
-# agent = create_agent(
-#     model=llm,
-#     tools=[collecting_info],
-#     system_prompt=system_agent_prompt
-# )
-
-# def ask(question) -> dict:
-#     """Answer the user's question about the PDF."""
-
-#     tl.last_retrieved_context = []
-
-#     result = agent.invoke(
-#         {"messages": [HumanMessage(content=question)]}
-#     )
-
-#     # Get the final AI response
-#     messages = result["messages"]
-
-#     answer = messages[-1].content
-
-#     return {
-#         "answer": answer,
-#         "context": tl.last_retrieved_context
-#     }
-
-# print(ask("What is the main topic of the PDF?"))
-
 
 
 from dotenv import load_dotenv
